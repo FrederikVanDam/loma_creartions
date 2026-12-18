@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual Environment
+.venv/
+
+# VS Code
+.vscode/
+
+# Environment
+.Environment
+
+# Excel tijdelijke bestanden
+~$*.xlsx
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database Files
+data/
+*.db
+*.sqlite
+*.sqlite3
